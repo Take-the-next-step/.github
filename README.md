@@ -1,1 +1,3 @@
-# .github
+# *You don’t need to see The finish line to take the next step*
+## *Discover inspiring wisdom on trusting the journey—even when you can't see the destination. Learn how faith, courage, and small steps bring spiritual growth and lasting motivation. Step into growth—embrace uncertainty and take your next step with confidence today!* [More details…](https://spiritualkhazaana.com/web-stories/you-dont-need-to-see-the-finish-line-to-take-the-next-step/)
+## #KeepGoing #FaithOverFear #NextStep #SpiritualJourney #Motivation #TrustTheProcess #NextStep #FaithJourney #TrustTheProcess #SpiritualGrowth #MoveForward
